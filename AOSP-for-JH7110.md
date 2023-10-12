@@ -7,6 +7,7 @@
 ## Clone the repo
 
 `$ git clone https://github.com/starfive-tech/aosp-linux.git`
+
 `$ cd aosp-linux`
 
 ## Merge the defconfig with Android recommended configurations
